@@ -1,0 +1,103 @@
+/* Tổng quát */
+* { box-sizing: border-box; transition: 0.3s; }
+body { font-family: 'Segoe UI', Arial, sans-serif; margin: 0; background: #f0f2f5; color: #333; }
+
+/* Header rực rỡ */
+header { 
+    background: linear-gradient(135deg, #1a5276, #2980b9); 
+    color: white; 
+    padding: 50px 20px; 
+    text-align: center;
+}
+header h1 { margin: 0; font-size: 2.2rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+
+/* Khối Slogan */
+.slogan { margin-top: 25px; }
+.row { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.block_3 { 
+    background: rgba(255,255,255,0.15); 
+    padding: 15px; 
+    border-radius: 12px; 
+    width: 220px; 
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+.block_3 h2 { margin: 0; font-size: 1.2rem; color: #ffcc00; }
+.block_3 p { margin: 5px 0 0; font-size: 0.9rem; }
+
+/* Bố cục Container (Sidebar + Content) */
+.container { 
+    display: flex; 
+    max-width: 1200px; 
+    margin: -30px auto 40px; /* Đẩy nhẹ lên trên header */
+    gap: 25px; 
+    padding: 0 15px;
+}
+
+/* Sidebar bên trái */
+.sidebar { 
+    flex: 1; 
+    background: white; 
+    padding: 25px; 
+    border-radius: 15px; 
+    height: fit-content;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.sidebar h3 { border-left: 4px solid #e67e22; padding-left: 10px; margin-top: 0; }
+.sidebar ul { list-style: none; padding: 0; }
+.sidebar li { margin-bottom: 12px; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+.sidebar a { text-decoration: none; color: #2c3e50; font-weight: 600; display: block; }
+.sidebar a:hover { color: #e67e22; padding-left: 5px; }
+
+/* Nội dung bên phải */
+.content { 
+    flex: 3; 
+    background: white; 
+    padding: 35px; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+}
+
+/* Lưới ảnh chuyên nghiệp */
+.image-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; 
+    margin-bottom: 30px; 
+}
+.img { 
+    width: 100%; 
+    height: 280px; 
+    object-fit: cover; 
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.img:hover { transform: scale(1.02); }
+
+/* Chữ nghĩa */
+article h2 { color: #1a5276; font-size: 1.8rem; margin-top: 0; }
+article p { text-align: justify; line-height: 1.8; color: #555; }
+
+/* Nút bấm */
+.btn { 
+    padding: 12px 25px; 
+    background: #e67e22; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 30px; 
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.3);
+}
+.btn:hover { background: #d35400; transform: translateY(-2px); }
+
+/* Footer */
+footer { background: #2c3e50; color: #bdc3c7; padding: 40px 5%; text-align: center; }
+.footer-col { flex: 1; }
+footer a { color: #ffcc00; text-decoration: none; }
+
+/* Thích ứng điện thoại */
+@media (max-width: 850px) {
+    .container { flex-direction: column; margin-top: 20px; }
+    .image-grid { grid-template-columns: 1fr; }
+    .sidebar { width: 100%; }
+}
